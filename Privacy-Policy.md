@@ -1,4 +1,4 @@
-This is the Endurance Dex Privacy Policy:
+This is the EnduranceDex Privacy Policy:
 
 
 What and Why Data is Collected?
@@ -12,4 +12,4 @@ How is the Data Stored?
 
 
 Who can Access the Data?
-- The Only Individuals with Access to the Data and Database are the Developers and Staff of Endurance Dex - The Data will Never be Released to the Public due to Security
+- The Only Individuals with Access to the Data and Database are the Developers and Staff of EnduranceDex - The Data will Never be Released to the Public due to Security and Safety
