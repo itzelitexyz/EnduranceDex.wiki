@@ -7,5 +7,10 @@ By Using the Application you Therefore Agree to follow the EnduranceDex Terms of
 By Using the Application you Therefore Agree to the EnduranceDex Privacy Policy
 
 
-Any form of Exploiting/Cheating is Prohibited and will mean Access is Revoked - This Includes Using Alternate Discord Accounts/Exploiting a Bug and/or Glitch/Creating Discord Servers with the only Purpose to 'Farm' endurances
+Any form of Exploiting/Cheating is Prohibited and will mean Access is Revoked:
+
+- Intentionally Exploiting without Reporting the Exploit
+- 'Farming' endurances/points
+- Use of Alternate or Other Users Accounts to launder endurances/points
+- Use of Alternate or Other Users Accounts to evade Blacklists
 
